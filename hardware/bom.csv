@@ -1,0 +1,10 @@
+﻿Name,Quantity,Component
+"KEYPAD1","1"," Keypad 4x4"
+"U1","1"," Arduino Uno R3"
+"PIEZO1","1"," Piezo"
+"D1","1","Red LED"
+"R1","1","1 kΩ Resistor"
+"Rpot1","1","250 kΩ Potentiometer"
+"M1","1"," DC Motor"
+"U3","1"," LCD 16 x 2"
+"2","1"," Breadboard"
